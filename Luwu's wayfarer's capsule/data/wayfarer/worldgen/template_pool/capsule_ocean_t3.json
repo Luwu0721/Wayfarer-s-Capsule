@@ -1,0 +1,15 @@
+{
+    "name": "wayfarer:capsule_ocean_t3",
+    "fallback": "empty",
+    "elements": [
+        {
+            "weight": 100,
+            "element": {
+                "location": "wayfarer:capsule_ocean_t3",
+                "processors": "minecraft:empty",
+                "projection": "rigid",
+                "element_type": "single_pool_element"
+            }
+        }
+    ]
+}

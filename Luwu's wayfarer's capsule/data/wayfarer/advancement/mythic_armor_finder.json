@@ -1,0 +1,98 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:diamond_helmet"
+        },
+        "title": {
+            "text": "Mythic Diamond Armor Collector",
+            "color": "dark_purple"
+        },
+        "description": {
+            "text": "Find any parts of Mythic Diamond Armor at Magic tier Wayfarer's Capsule and Enjoy Undefeatable Power",
+            "color": "aqua"
+        },
+        "frame": "challenge",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "parent": "wayfarer:rare_items_collector",
+    "criteria": {
+        "find_parts_of_mythic_diamond_helmet": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:diamond_helmet"
+                        ],
+                        "components":{
+                            "enchantments": {
+                                "protection": 10
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "find_parts_of_mythic_diamond_chestplate": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:diamond_chestplate"
+                        ],
+                        "components":{
+                            "enchantments": {
+                                "protection": 10
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "find_parts_of_mythic_diamond_leggings": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:diamond_leggings"
+                        ],
+                        "components":{
+                            "enchantments": {
+                                "protection": 10
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "find_parts_of_mythic_diamond_boots": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:diamond_boots"
+                        ],
+                        "components":{
+                            "enchantments": {
+                                "protection": 10
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "find_parts_of_mythic_diamond_helmet",
+            "find_parts_of_mythic_diamond_chestplate",
+            "find_parts_of_mythic_diamond_leggings",
+            "find_parts_of_mythic_diamond_boots"
+        ]
+    ]
+}

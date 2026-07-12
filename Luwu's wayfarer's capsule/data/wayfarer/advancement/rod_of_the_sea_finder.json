@@ -1,0 +1,44 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:fishing_rod"
+        },
+        "title": {
+            "text": "Rod of the Sea Collector",
+            "color": "blue"
+        },
+        "description": {
+            "text": "Find Rod-of-the-Sea at Ocean Wayfarer's Capsule",
+            "color": "aqua"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "parent": "wayfarer:one_time_rocket_finder",
+    "criteria": {
+        "find_rod_of_the_sea": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:fishing_rod"
+                        ],
+                        "components":{
+                            "minecraft:custom_name": {
+                                "text": "Rod of the Sea"
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "find_rod_of_the_sea"
+        ]
+    ]
+}

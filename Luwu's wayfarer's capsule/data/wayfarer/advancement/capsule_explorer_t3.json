@@ -1,0 +1,77 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:diamond_block"
+        },
+        "title": {
+            "text": "Wandering Hours",
+            "color": "#A020F0"
+        },
+        "description": {
+            "text": "Find Wayfarer's Capsule Diamond Tier",
+            "color": "aqua"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "parent": "wayfarer:capsule_explorer_t2",
+    "criteria": {
+        "enter_capsule_plains_t3": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": [
+                    {
+                        "condition": "minecraft:entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                            "location": {
+                                "structures": "wayfarer:capsule_plains_t3"
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "enter_capsule_desert_t3": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": [
+                    {
+                        "condition": "minecraft:entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                            "location": {
+                                "structures": "wayfarer:capsule_desert_t3"
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "enter_capsule_ocean_t3": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": [
+                    {
+                        "condition": "minecraft:entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                            "location": {
+                                "structures": "wayfarer:capsule_ocean_t3"
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "enter_capsule_plains_t3",
+            "enter_capsule_desert_t3",
+            "enter_capsule_ocean_t3"
+        ]
+    ]
+}

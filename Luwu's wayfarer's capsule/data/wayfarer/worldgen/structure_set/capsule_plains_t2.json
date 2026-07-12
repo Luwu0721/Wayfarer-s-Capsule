@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "wayfarer:capsule_plains_t2",
+      "weight": 100
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 4514,
+    "spacing": 52,
+    "separation": 26,
+    "frequency": 0.2
+  }
+}

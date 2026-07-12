@@ -1,0 +1,77 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:lapis_block"
+        },
+        "title": {
+            "text": "The Age of Magic",
+            "color": "dark_purple"
+        },
+        "description": {
+            "text": "Find Wayfarer's Capsule Magic Tier",
+            "color": "aqua"
+        },
+        "frame": "challenge",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "parent": "wayfarer:capsule_explorer_t2",
+    "criteria": {
+        "enter_capsule_plains_very_special": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": [
+                    {
+                        "condition": "minecraft:entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                            "location": {
+                                "structures": "wayfarer:capsule_plains_very_special"
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "enter_capsule_desert_very_special": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": [
+                    {
+                        "condition": "minecraft:entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                            "location": {
+                                "structures": "wayfarer:capsule_desert_very_special"
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "enter_capsule_ocean_very_special": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": [
+                    {
+                        "condition": "minecraft:entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                            "location": {
+                                "structures": "wayfarer:capsule_ocean_very_special"
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "enter_capsule_plains_very_special",
+            "enter_capsule_desert_very_special",
+            "enter_capsule_ocean_very_special"
+        ]
+    ]
+}

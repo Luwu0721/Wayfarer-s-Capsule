@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "wayfarer:capsule_ocean_t1",
+      "weight": 100
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 2099,
+    "spacing": 72,
+    "separation": 36,
+    "frequency": 0.20
+  }
+}

@@ -1,0 +1,44 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:trident"
+        },
+        "title": {
+            "text": "One Time ROCKET!!! Collector",
+            "color": "green"
+        },
+        "description": {
+            "text": "Find one-time-ROCKET!!! at Ocean Wayfarer's Capsule",
+            "color": "aqua"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "parent": "wayfarer:rare_items_collector",
+    "criteria": {
+        "find_one_time_rocket": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": [
+                            "minecraft:trident"
+                        ],
+                        "components":{
+                            "enchantments": {
+                                "riptide": 10
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "find_one_time_rocket"
+        ]
+    ]
+}

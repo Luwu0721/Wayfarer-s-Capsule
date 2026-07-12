@@ -1,0 +1,77 @@
+{
+    "display": {
+        "icon": {
+            "id": "minecraft:copper_block"
+        },
+        "title": {
+            "text": "Newcome Wayfarer",
+            "color": "green"
+        },
+        "description": {
+            "text": "Find Wayfarer's Capsule Bronze Tier",
+            "color": "aqua"
+        },
+        "frame": "task",
+        "show_toast": true,
+        "announce_to_chat": true,
+        "hidden": false
+    },
+    "parent": "wayfarer:capsule_explorer",
+    "criteria": {
+        "enter_capsule_plains_t1": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": [
+                    {
+                        "condition": "minecraft:entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                            "location": {
+                                "structures": "wayfarer:capsule_plains_t1"
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "enter_capsule_desert_t1": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": [
+                    {
+                        "condition": "minecraft:entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                            "location": {
+                                "structures": "wayfarer:capsule_desert_t1"
+                            }
+                        }
+                    }
+                ]
+            }
+        },
+        "enter_capsule_ocean_t1": {
+            "trigger": "minecraft:location",
+            "conditions": {
+                "player": [
+                    {
+                        "condition": "minecraft:entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                            "location": {
+                                "structures": "wayfarer:capsule_ocean_t1"
+                            }
+                        }
+                    }
+                ]
+            }
+        }
+    },
+    "requirements": [
+        [
+            "enter_capsule_plains_t1",
+            "enter_capsule_desert_t1",
+            "enter_capsule_ocean_t1"
+        ]
+    ]
+}

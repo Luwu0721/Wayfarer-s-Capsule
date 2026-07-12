@@ -1,0 +1,15 @@
+{
+  "structures": [
+    {
+      "structure": "wayfarer:capsule_desert_t3",
+      "weight": 100
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 214,
+    "spacing": 60,
+    "separation": 30,
+    "frequency": 0.1
+  }
+}

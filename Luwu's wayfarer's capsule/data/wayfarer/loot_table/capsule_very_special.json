@@ -1,0 +1,589 @@
+{
+    "type": "chest",
+    "pools": [
+        {
+            "rolls": {
+                "min": 1,
+                "max": 1
+            },
+            "entries": [
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_helmet",
+                    "weight": 5,
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": {
+                                "min": 1,
+                                "max": 1
+                            }
+                        },
+                        {
+                            "function": "set_enchantments",
+                            "enchantments": {
+                                "protection": 5
+                            }
+                        },
+                        {
+                            "function": "set_name",
+                            "name": "Common Magic Diamond Helmet"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_chestplate",
+                    "weight": 5,
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": {
+                                "min": 1,
+                                "max": 1
+                            }
+                        },
+                        {
+                            "function": "set_enchantments",
+                            "enchantments": {
+                                "protection": 5
+                            }
+                        },
+                        {
+                            "function": "set_name",
+                            "name": "Common Magic Diamond Chestplate"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_leggings",
+                    "weight": 5,
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": {
+                                "min": 1,
+                                "max": 1
+                            }
+                        },
+                        {
+                            "function": "set_enchantments",
+                            "enchantments": {
+                                "protection": 5
+                            }
+                        },
+                        {
+                            "function": "set_name",
+                            "name": "Common Magic Diamond Leggings"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_boots",
+                    "weight": 5,
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": {
+                                "min": 1,
+                                "max": 1
+                            }
+                        },
+                        {
+                            "function": "set_enchantments",
+                            "enchantments": {
+                                "protection": 5
+                            }
+                        },
+                        {
+                            "function": "set_name",
+                            "name": "Common Magic Diamond Boots"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_helmet",
+                    "weight": 5,
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": {
+                                "min": 1,
+                                "max": 1
+                            }
+                        },
+                        {
+                            "function": "set_enchantments",
+                            "enchantments": {
+                                "protection": 6
+                            }
+                        },
+                        {
+                            "function": "set_name",
+                            "name": "Uncommon Magic Diamond Helmet"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_chestplate",
+                    "weight": 5,
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": {
+                                "min": 1,
+                                "max": 1
+                            }
+                        },
+                        {
+                            "function": "set_enchantments",
+                            "enchantments": {
+                                "protection": 6
+                            }
+                        },
+                        {
+                            "function": "set_name",
+                            "name": "Uncommon Magic Diamond Chestplate"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_leggings",
+                    "weight": 5,
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": {
+                                "min": 1,
+                                "max": 1
+                            }
+                        },
+                        {
+                            "function": "set_enchantments",
+                            "enchantments": {
+                                "protection": 6
+                            }
+                        },
+                        {
+                            "function": "set_name",
+                            "name": "Uncommon Magic Diamond Leggings"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_boots",
+                    "weight": 5,
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": {
+                                "min": 1,
+                                "max": 1
+                            }
+                        },
+                        {
+                            "function": "set_enchantments",
+                            "enchantments": {
+                                "protection": 6
+                            }
+                        },
+                        {
+                            "function": "set_name",
+                            "name": "Uncommon Magic Diamond Boots"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_helmet",
+                    "weight": 4,
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": {
+                                "min": 1,
+                                "max": 1
+                            }
+                        },
+                        {
+                            "function": "set_enchantments",
+                            "enchantments": {
+                                "protection": 7
+                            }
+                        },
+                        {
+                            "function": "set_name",
+                            "name": "Rare Magic Diamond Helmet"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_chestplate",
+                    "weight": 4,
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": {
+                                "min": 1,
+                                "max": 1
+                            }
+                        },
+                        {
+                            "function": "set_enchantments",
+                            "enchantments": {
+                                "protection": 7
+                            }
+                        },
+                        {
+                            "function": "set_name",
+                            "name": "Rare Magic Diamond Chestplate"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_leggings",
+                    "weight": 4,
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": {
+                                "min": 1,
+                                "max": 1
+                            }
+                        },
+                        {
+                            "function": "set_enchantments",
+                            "enchantments": {
+                                "protection": 7
+                            }
+                        },
+                        {
+                            "function": "set_name",
+                            "name": "Rare Magic Diamond Leggings"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_boots",
+                    "weight": 4,
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": {
+                                "min": 1,
+                                "max": 1
+                            }
+                        },
+                        {
+                            "function": "set_enchantments",
+                            "enchantments": {
+                                "protection": 7
+                            }
+                        },
+                        {
+                            "function": "set_name",
+                            "name": "Rare Magic Diamond Boots"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_helmet",
+                    "weight": 4,
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": {
+                                "min": 1,
+                                "max": 1
+                            }
+                        },
+                        {
+                            "function": "set_enchantments",
+                            "enchantments": {
+                                "protection": 8
+                            }
+                        },
+                        {
+                            "function": "set_name",
+                            "name": "Epic Magic Diamond Helmet"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_chestplate",
+                    "weight": 4,
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": {
+                                "min": 1,
+                                "max": 1
+                            }
+                        },
+                        {
+                            "function": "set_enchantments",
+                            "enchantments": {
+                                "protection": 8
+                            }
+                        },
+                        {
+                            "function": "set_name",
+                            "name": "Epic Magic Diamond Chestplate"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_leggings",
+                    "weight": 4,
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": {
+                                "min": 1,
+                                "max": 1
+                            }
+                        },
+                        {
+                            "function": "set_enchantments",
+                            "enchantments": {
+                                "protection": 8
+                            }
+                        },
+                        {
+                            "function": "set_name",
+                            "name": "Epic Magic Diamond Leggings"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_boots",
+                    "weight": 4,
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": {
+                                "min": 1,
+                                "max": 1
+                            }
+                        },
+                        {
+                            "function": "set_enchantments",
+                            "enchantments": {
+                                "protection": 8
+                            }
+                        },
+                        {
+                            "function": "set_name",
+                            "name": "Epic Magic Diamond Boots"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_helmet",
+                    "weight": 4,
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": {
+                                "min": 1,
+                                "max": 1
+                            }
+                        },
+                        {
+                            "function": "set_enchantments",
+                            "enchantments": {
+                                "protection": 9
+                            }
+                        },
+                        {
+                            "function": "set_name",
+                            "name": "Legendary Magic Diamond Helmet"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_chestplate",
+                    "weight": 4,
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": {
+                                "min": 1,
+                                "max": 1
+                            }
+                        },
+                        {
+                            "function": "set_enchantments",
+                            "enchantments": {
+                                "protection": 9
+                            }
+                        },
+                        {
+                            "function": "set_name",
+                            "name": "Legendary Magic Diamond Chestplate"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_leggings",
+                    "weight": 4,
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": {
+                                "min": 1,
+                                "max": 1
+                            }
+                        },
+                        {
+                            "function": "set_enchantments",
+                            "enchantments": {
+                                "protection": 9
+                            }
+                        },
+                        {
+                            "function": "set_name",
+                            "name": "Legendary Magic Diamond Leggings"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_boots",
+                    "weight": 4,
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": {
+                                "min": 1,
+                                "max": 1
+                            }
+                        },
+                        {
+                            "function": "set_enchantments",
+                            "enchantments": {
+                                "protection": 9
+                            }
+                        },
+                        {
+                            "function": "set_name",
+                            "name": "Legendary Magic Diamond Boots"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_helmet",
+                    "weight": 4,
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": {
+                                "min": 1,
+                                "max": 1
+                            }
+                        },
+                        {
+                            "function": "set_enchantments",
+                            "enchantments": {
+                                "protection": 10
+                            }
+                        },
+                        {
+                            "function": "set_name",
+                            "name": "Mythic Magic Diamond Helmet"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_chestplate",
+                    "weight": 4,
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": {
+                                "min": 1,
+                                "max": 1
+                            }
+                        },
+                        {
+                            "function": "set_enchantments",
+                            "enchantments": {
+                                "protection": 10
+                            }
+                        },
+                        {
+                            "function": "set_name",
+                            "name": "Mythic Magic Diamond Chestplate"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_leggings",
+                    "weight": 4,
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": {
+                                "min": 1,
+                                "max": 1
+                            }
+                        },
+                        {
+                            "function": "set_enchantments",
+                            "enchantments": {
+                                "protection": 10
+                            }
+                        },
+                        {
+                            "function": "set_name",
+                            "name": "Mythic Magic Diamond Leggings"
+                        }
+                    ]
+                },
+                {
+                    "type": "item",
+                    "name": "minecraft:diamond_boots",
+                    "weight": 4,
+                    "functions": [
+                        {
+                            "function": "set_count",
+                            "count": {
+                                "min": 1,
+                                "max": 1
+                            }
+                        },
+                        {
+                            "function": "set_enchantments",
+                            "enchantments": {
+                                "protection": 10
+                            }
+                        },
+                        {
+                            "function": "set_name",
+                            "name": "Mythic Magic Diamond Boots"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

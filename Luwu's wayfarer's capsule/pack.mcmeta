@@ -1,0 +1,17 @@
+{
+    "pack": {
+        "pack_format": 107,
+        "description": {
+            "text": "Luwu's Wayfarer Capsule",
+            "color": "aqua",
+            "extra": [
+                {
+                    "text": " v0.1",
+                    "color": "gray"
+                }
+            ]
+        },
+		"min_format": [101, 0],
+        "max_format": [107, 1]
+    }
+}
