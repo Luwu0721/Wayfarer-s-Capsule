@@ -3,6 +3,10 @@ A Minecraft mod/datapack Adds cozy, naturally-spawning buildings with useful loo
 
 Here is the link at Modrinth: https://modrinth.com/datapack/luwus-wayfarers-capsule
 
+**If you encounter any issues while playing, you can send an email to 19073022@qq.com**
+
+**Since I rarely maintain this page, the content below may be outdated. However, my Modrinth page and email remain active.**
+
 # Luwu's Wayfarer's Capsule
 
 **A cozy collection of compact, wanderer‑friendly shelters that feel like home on the road.**
