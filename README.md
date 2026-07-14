@@ -40,6 +40,17 @@ A submerged sanctuary beneath the waves. The top features a **Conduit** with a c
 
 **Generates in:** Ocean, Deep Ocean, Warm Ocean, Deep Warm Ocean, Lukewarm Ocean, Deep Lukewarm Ocean, Cold Ocean, Deep Cold Ocean, Frozen Ocean, Deep Frozen Ocean
 
+### **Cherry Wayfarer's Capsules**
+A peaceful retreat tucked away among pink‑petalled cherry trees. Soft hues, wooden accents, and a serene atmosphere – perfect for a quiet stop on your journey.
+
+**Generates in:** Cherry Grove
+
+### **Snowy Wayfarer's Capsules**
+
+A warm and cozy shelter amidst the frozen wilderness. However, due to the harsh snowy environment, the Bronze and Gold tier Snowy Capsules have become encased in ice and snow — you may need to mine through hard ice to retrieve the loot inside. In contrast, the Diamond and Magic tier Snowy Capsules remain warm and cozy inside, just like home.
+
+**Generates in:** Snowy Plains, Snowy Slopes, Snowy Taiga, Snowy Beach, Ice Spikes, Frozen Peaks, Jagged Peaks
+
 ### ✨ More to come!
 Additional biome‑specific capsule types are already in development – stay tuned for future updates!
 
@@ -86,35 +97,35 @@ The geyser is formed by placing **Potent Sulfur above a Magma block**, with **1�
 
 > **💡 Tip:** For the best visual experience, we recommend using a **seamless / connected glass** texture pack or mod – it makes the glass panels look much cleaner!
 
-**Plains Wayfarer's Capsule (Diamond tier)** – in a forest clearing:
+**Plains Wayfarer's Capsule**
 
 Day /
 
 ![Plains Wayfarer's Capsules (Day)](https://cdn.modrinth.com/data/cached_images/69735e4e597b0419418413e353aa7a5b9269bba3.png)
 
-Rain /
-
-![Plains Wayfarer's Capsules (Rain)](https://cdn.modrinth.com/data/cached_images/fa6f8c63c671bbbd3c620e3817b2d8933861292d.png)
-
-Midnight /
-
-![Plains Wayfarer's Capsules (Midnight)](https://cdn.modrinth.com/data/cached_images/4619a1b0124c43069c075571c7e6ff06410e012c.png)
-
 ---
 
-**Desert Wayfarer's Capsule (Diamond tier)** – in the desert:
+**Desert Wayfarer's Capsule**
 
 Day /
 
 ![Desert Wayfarer's Capsules (Day)](https://cdn.modrinth.com/data/cached_images/b4ed9bce4f44159ee5f9ee3f1c9b09cf8ee63849.png)
 
-Rain (Fog) /
+---
 
-![Desert Wayfarer's Capsules (Rain/Fog)](https://cdn.modrinth.com/data/cached_images/1ad484b1666616535848c98e14e77e2fd4e8b87e.png)
+**Cherry Wayfarer's Capsule**
 
-Midnight /
+Day/
 
-![Desert Wayfarer's Capsules (Midnight)](https://cdn.modrinth.com/data/cached_images/848572314c8c48d844d37f51ca9fc4caf6b78d9d.png)
+![Cherry Wayfarer's Capsules (Day)](https://cdn.modrinth.com/data/cached_images/b4884a229af59c8bb34634c416f71338a9fe18d9.png)
+
+---
+
+**Snowy Wayfarer's Capsule**
+
+Day/
+
+![Snowy Wayfarer's Capsule (Day)](https://cdn.modrinth.com/data/cached_images/da66ab9db3736ddbb2301df110487a1dfea2e270.png)
 
 ---
 
@@ -130,7 +141,7 @@ Midnight /
 
 ## 🎯 Advancements
 
-This project adds **8 new advancements** to track your exploration progress. Venture out, find different capsules and tiers, and fill out your collection!
+This project adds **10 new advancements** to track your exploration progress. Venture out, find different capsules and tiers, and fill out your collection!
 
 ---
 
